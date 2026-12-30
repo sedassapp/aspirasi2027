@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aspirasi SEDASS 2027</title>
+<meta name="description" content="Buku aspirasi SMK Seri Damai 2027 dalam bentuk interaktif: takwim, tugas guru, jawatankuasa, jadual, pelan sekolah dan panduan.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14245c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap">
+<style>
+%%GAYA%%
+</style>
+</head>
+<body>
+<a class="lompat" href="#isi" onclick="event.preventDefault();document.querySelector('main').focus()">Terus ke kandungan</a>
+<header class="palang"><a class="jenama" href="#utama"><img alt="" width="34" height="34"><span>Aspirasi SEDASS<small id="ks">Utama</small></span></a><button id="bc2" aria-label="Cari"></button><button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="sisi"></button></header>
+<div class="sisi" id="sisi"><a class="jenama" href="#utama"><img alt="" width="42" height="42"><span>Aspirasi SEDASS 2027<small>SMK Seri Damai</small></span></a>
+<nav class="nav" aria-label="Utama" style="display:grid;gap:4px"><button id="bc" style="border:1px solid #ffffff4d;margin-bottom:8px"><span>Cari</span><kbd class="kekunci" aria-hidden="true">/</kbd></button><div id="navl" style="display:grid;gap:4px"></div></nav></div>
+<main id="isi" tabindex="-1" style="outline:0"></main>
+<dialog id="laci" aria-label="Butiran"></dialog>
+<dialog id="cari" aria-label="Carian"><div class="atas"><input class="medan" id="ci" type="search" autocomplete="off" aria-label="Cari dalam buku aspirasi" placeholder="Cari guru, acara, bilik atau peraturan"><button class="btn ikon" id="ct" data-tutup aria-label="Tutup"></button></div><div id="hasil" aria-live="polite"></div></dialog>
+<datalist id="sn"></datalist>
+<noscript><p style="padding:24px">Laman ini memerlukan JavaScript. Sila hidupkan JavaScript dalam pelayar anda.</p></noscript>
+<script type="application/json" id="data">%%DATA%%</script>
+<script type="application/json" id="gambar">%%GAMBAR%%</script>
+<script>
+%%FUNGSI%%
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Hanya laman dan sumbernya dikongsi
+/*
+!/.gitignore
+!/index.html
+!/PLAN.md
+!/binaan/
+__pycache__/
+desktop.ini
