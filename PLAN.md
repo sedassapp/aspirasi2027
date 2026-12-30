@@ -16,7 +16,7 @@ Buku aspirasi ialah rujukan setahun, tetapi maklumat seorang guru berselerak di 
 | Bahagian | Kandungan | Muka surat buku | Interaksi |
 |---|---|---|---|
 | Utama | Minggu semasa, tema, guru bertugas, acara terdekat | 21-33, 84-85 | Dikira ikut tarikh sebenar; seret reben emas untuk memilih minggu |
-| Tugas saya | Tugas, tarikh dan perjumpaan seorang guru dalam satu paparan | Semua | Pilih nama; pilihan diingati; cetak; eksport kalendar |
+| Tugas saya | Tugas, tarikh dan perjumpaan seorang guru dalam satu paparan | Semua | Pilih nama daripada senarai A-Z atau foto; pilihan diingati; cetak; eksport kalendar |
 | Takwim | Acara setahun, cuti, tarikh hijrah | 17-58 | Tapis ikut bidang, paparan bulan atau senarai, butiran hari |
 | Sasaran | 10 matlamat strategik, GPS SPM, kokurikulum, KPI HEM | 5, 88, 103, 119 | Carta dengan petua alat, tukar GPS atau peratus |
 | Warga | Carta pengurusan dan direktori 89 guru dan AKP | 60-77 | Cari, tapis, buka profil |

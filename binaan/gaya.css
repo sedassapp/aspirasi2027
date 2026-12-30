@@ -95,7 +95,7 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:11px 18px
 .em{font:400 clamp(60px,8vw,104px)/1 var(--serif);letter-spacing:-.03em;padding:0 .06em .06em 0;background:var(--emas) center/cover;-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
 /* tugas saya */
 .diri{display:flex;gap:22px;align-items:center;flex-wrap:wrap}.diri>div{flex:1 1 260px;min-width:0;display:grid;gap:4px}.diri h1{font-size:clamp(28px,3vw,42px)}.gl.besar{margin:0;flex:none}.gl.besar img{width:124px;height:124px}
-.kep .baris{margin-top:12px}
+.kep .baris{margin-top:12px}.kep .baris select{width:154px;min-height:44px;border-color:var(--line);font-weight:600;cursor:pointer}
 /* takwim */
 .jalur{display:grid;gap:4px;min-width:0}.jalur .jr{display:grid;grid-template-columns:52px repeat(37,minmax(0,1fr));gap:clamp(1px,.25vw,4px);align-items:center;justify-items:center}.jalur button{justify-self:stretch;font-weight:600;font-size:15px;color:var(--ink);min-height:28px;padding-left:8px;margin-left:-8px}.jalur button:hover{color:var(--link)}.jalur button[aria-pressed=true]{background:var(--kuas) 0 50%/100% 100% no-repeat;color:#14245c}
 .jalur i{width:100%;height:18px;border-radius:4px;background:color-mix(in srgb,var(--p) 13%,transparent);cursor:pointer;min-width:0}.jalur i.x{background:none;cursor:default}.jalur i.hm{background:color-mix(in srgb,var(--p) 6%,transparent)}.jalur i.kini{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}.jalur i:not(.x):hover{outline:2px solid var(--ink);outline-offset:1px}.jalur .hh{font-size:13px;color:var(--mut);text-align:center;font-style:normal;height:auto}
