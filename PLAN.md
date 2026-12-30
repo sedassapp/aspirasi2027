@@ -15,7 +15,7 @@ Buku aspirasi ialah rujukan setahun, tetapi maklumat seorang guru berselerak di 
 
 | Bahagian | Kandungan | Muka surat buku | Interaksi |
 |---|---|---|---|
-| Utama | Minggu semasa, tema, guru bertugas, acara terdekat | 21-33, 84-85 | Dikira ikut tarikh sebenar; boleh tukar minggu |
+| Utama | Minggu semasa, tema, guru bertugas, acara terdekat | 21-33, 84-85 | Dikira ikut tarikh sebenar; seret reben emas untuk memilih minggu |
 | Tugas saya | Tugas, tarikh dan perjumpaan seorang guru dalam satu paparan | Semua | Pilih nama; pilihan diingati; cetak; eksport kalendar |
 | Takwim | Acara setahun, cuti, tarikh hijrah | 17-58 | Tapis ikut bidang, paparan bulan atau senarai, butiran hari |
 | Sasaran | 10 matlamat strategik, GPS SPM, kokurikulum, KPI HEM | 5, 88, 103, 119 | Carta dengan petua alat, tukar GPS atau peratus |
@@ -32,6 +32,7 @@ Carian global merentas semua bahagian: tekan `/` atau butang Cari.
 
 - Warna daripada lencana sekolah: biru (ilmu), kuning (kesetiaan), merah (semangat).
 - Gambar daripada lukisan cat air dalam buku sendiri: kulit, dataran, taman, pejabat, Peace Coffee House.
+- Semua bahagian memakai gaya cat air dan emas: setiap satu ada lukisan sendiri daripada buku, sapuan emas menanda pilihan semasa, basuhan cat air menjadi panel, dan huruf serif sepadan dengan tulisan SEDASS.
 - Setiap bidang ada warna tetap di seluruh laman, sentiasa bersama label teks.
 - Mod cerah dan gelap ikut tetapan peranti.
 - Direka untuk telefon dahulu, kemudian skrin besar.
@@ -59,7 +60,7 @@ Carian global merentas semua bahagian: tekan `/` atau butang Cari.
 | `binaan/gaya.css` | Rupa laman |
 | `binaan/fungsi.js` | Fungsi laman |
 | `binaan/bina.py` | Gabungkan data, gambar dan templat menjadi `index.html` |
-| `binaan/gambar/` | Foto dan lukisan daripada buku |
+| `binaan/gambar/` | Foto dan lukisan daripada buku. `k_` ialah kepala bahagian, `u_` ialah lukisan unit |
 | `SEMAKAN BUKU.md` | Percanggahan dalam buku yang perlu disahkan sekolah (di komputer sahaja) |
 
 ## 7. Cara kemas kini
@@ -74,7 +75,7 @@ Untuk melihat laman pada tarikh tertentu, tambah `?tarikh=2027-03-16` di hujung 
 
 - Semua 259 sel takwim dalam buku ada padanan dalam laman.
 - Rujukan nama kepada 89 warga dan rujukan bilik tiada yang putus.
-- 28 paparan pada lebar telefon (390 px): tiada yang melimpah ke sisi.
+- 28 paparan pada lapan lebar skrin (320 hingga 1900 px): tiada laman yang melimpah ke sisi.
 - Halaman tugas semua 89 warga dibuka, dan 775 butang diklik, tanpa ralat.
 - 14 tarikh berbeza, termasuk hari sekolah, hujung minggu, cuti dan selepas sesi.
 - Kontras teks dalam mod cerah dan gelap, carian, papan kekunci, cetakan dan fail kalendar.

@@ -8,12 +8,12 @@ import base64, json, pathlib
 sini = pathlib.Path(__file__).resolve().parent
 baca = lambda n: (sini / n).read_text(encoding="utf-8")
 JENIS = {".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg"}
-GUNA = {"kulit", "depan", "pentadbiran", "kurikulum", "hem", "koko", "ppki", "taman", "lencana"}
+GUNA = {"lencana", "kulit", "bentang", "udara", "awan", "sapu", "emas", "kuas", "biru", "kuning", "hijau", "atap"}
 
 data = json.loads(baca("data.json"))
 gambar = {}
 for f in sorted((sini / "gambar").iterdir()):
-    if f.suffix in JENIS and (f.stem in GUNA or f.stem.startswith("foto-")):
+    if f.suffix in JENIS and (f.stem in GUNA or f.stem.startswith(("foto-", "k_", "u_"))):
         gambar[f.stem] = f"data:{JENIS[f.suffix]};base64," + base64.b64encode(f.read_bytes()).decode()
 tiada = [s["id"] for s in data["staf"] if "foto-" + s["id"] not in gambar]
 if tiada:
